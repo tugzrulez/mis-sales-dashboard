@@ -1,0 +1,4 @@
+channel,orders,units,revenue,avg_order_value
+Retail,689,7086.0,18469513.64,26806.26
+Distributor,669,7095.0,17902978.06,26760.8
+Online,642,6520.0,17326823.28,26988.82
